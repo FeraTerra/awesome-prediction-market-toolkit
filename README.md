@@ -9,7 +9,7 @@ Maintained by Tal Shmuel Harel: [X](https://x.com/TalHarelTal) · [LinkedIn](htt
 
 A working list of tools for trading, tracking, researching, and financing positions on prediction markets (Polymarket, Kalshi, and others). Each entry covers what it does, what it's best for, who's behind it (where that's actually public), pricing, and phase. Entries are added as they're found. Nothing here is guaranteed to be maintained by its creators, so vet anything you connect a wallet to.
 
-Every tool here gets reviewed monthly to catch dead links, pulled products, and anything that's gone quiet. Flag anything we've missed and we'll get to it.
+Entries are re-checked on a rolling basis, oldest first, to catch dead links, pulled products, and anything that's gone quiet. Each one shows the month it was last reviewed. Flag anything we've missed and we'll get to it.
 
 If this list saves you some digging, a ⭐ on the repo helps more people find it (no pressure either way, the list stays free and open regardless).
 
