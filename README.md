@@ -17,7 +17,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 76 (+9 since last update) | 8 | 37 (+8 since last update) | 1,274 |
+| 77 (+1 since last update) | 8 | 38 (+1 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -28,7 +28,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 | [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 7 |
 | [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 7 |
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 12 |
-| [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 4 |
+| [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 5 |
 | [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 16 |
 | [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
 | [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 18 |
@@ -305,10 +305,10 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
 - **[HalfPoint](https://halfpoint.tech/prediction-markets)**: Sports data API with a de-vigged, market-implied consensus probability per outcome, and each game's Kalshi market tickers and Polymarket CLOB token ids, to compare a venue's price with the consensus.
-  The Risk plan adds a bet-stop for market makers, allowing to widen or pull quotes in the seconds around price-moving events (e.g., scores). REST, SSE and an MCP server ([quickstart](https://halfpoint.tech/p/quickstart-nba-98bb642aefb4)).
+  The Risk plan adds a bet-stop that lets market makers widen or pull quotes around scores. REST, SSE and an MCP server.
   - **Best for:** checking a Kalshi or Polymarket sports price against a de-vigged market consensus for the same game.
-  - **Team:** HalfPoint.
-  - **Pricing:** free delayed sample, no key; from $49/mo, 7-day trial with card ([pricing](https://halfpoint.tech/pricing)); x402 per request in USDC.
+  - **Team:** HalfPoint (Switzerland).
+  - **Pricing:** from $49/mo after a 7-day trial (card required), or pay per request in USDC via x402 ([pricing](https://halfpoint.tech/pricing)).
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
