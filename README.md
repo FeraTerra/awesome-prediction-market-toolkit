@@ -17,7 +17,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 77 (+1 since last update) | 8 | 38 (+1 since last update) | 1,274 |
+| 78 (+2 since last update) | 8 | 39 (+2 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -25,7 +25,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Category | What it covers | Tools |
 |---|---|---|
-| [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 7 |
+| [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 8 |
 | [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 7 |
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 12 |
 | [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 5 |
